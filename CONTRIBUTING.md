@@ -72,3 +72,7 @@ Settings: black (line-length 120), isort (profile black), flake8 (max-line-lengt
 ## Branching
 
 The default development branch is `development`.
+
+## Pull requests
+
+The description follows [`.github/pull_request_template.md`](.github/pull_request_template.md).
